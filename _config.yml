@@ -5,7 +5,7 @@ title                    : "Junteng Liu"
 title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu - First-year PhD candidate at HKUST NLP Group"
-url                      : "https://borderzajoist.github.io/LJT-Homepage"
+url                      : "https://borderzajoist.github.io"
 baseurl                  : "/LJT-Homepage"
 repository               : "Borderzajoist/LJT-Homepage"
 
@@ -100,17 +100,20 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : "junteng88716710"
 facebook:
   username               :
   app_id                 :
   publisher              :
 og_image                 : og-image.png
-og_description           :
+og_description           : "Junteng Liu - First-year PhD candidate at HKUST NLP Group"
 social:
-  type                   :
-  name                   :
+  type                   : Person
+  name                   : "Junteng Liu"
   links:
+    - https://github.com/Vicent0205
+    - https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate
+    - https://x.com/junteng88716710
 
 # Analytics
 analytics:
